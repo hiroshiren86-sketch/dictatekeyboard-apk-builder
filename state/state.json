@@ -1,12 +1,12 @@
 {
-  "latest_tag": "v6.5.1",
-  "latest_sha": "eb282491a4455dd58483f83b569109dff05c08ea",
-  "build_status": "success",
-  "build_tag": "v6.5.1",
+  "latest_tag": "v6.6.0",
+  "latest_sha": "946bd33c92035fe5cbf51cfdd7674e071d4a0763",
+  "build_status": "pending",
+  "build_tag": "v6.6.0",
   "retries": 0,
   "max_retries": 2,
-  "last_check": "2026-12-03T09:43:51+00:00",
-  "queued_at": "2026-12-03T09:43:51+00:00",
+  "last_check": "2026-12-29T17:39:48+00:00",
+  "queued_at": "2026-12-29T17:39:48+00:00",
   "finished_at": "2026-12-03T09:58:10+00:00",
   "history": [
     {
@@ -165,6 +165,13 @@
       "tag": "v6.5.1",
       "status": "success",
       "retries": 0
+    },
+    {
+      "at": "2026-12-29T17:39:48+00:00",
+      "event": "queued",
+      "tag": "v6.6.0",
+      "sha": "946bd33c9203",
+      "reason": "tag_nuevo v6.5.1 -> v6.6.0"
     }
   ]
 }
